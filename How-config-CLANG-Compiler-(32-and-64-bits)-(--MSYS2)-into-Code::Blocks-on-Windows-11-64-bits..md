@@ -1,5 +1,5 @@
 
-Name of Wiki : How config CLANG Compiler (32 and 64 bits) (+ MSYS2) into Code::Blocks on Windows 11 64 bits.
+# How config CLANG Compiler (32 and 64 bits) (+ MSYS2) into Code::Blocks on Windows 11 64 bits.
 
 Author :					Thierry DECHAIZE
 Creation date : 			2024/08/10
