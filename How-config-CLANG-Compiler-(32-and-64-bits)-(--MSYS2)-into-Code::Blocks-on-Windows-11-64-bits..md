@@ -87,22 +87,22 @@ PS : source file "hellowworld.c" :
 
 #include <stdio.h>
 
-int main(int argc, char *argv[]) {
-/* printf() displays the string inside quotation  */
-   printf("Hello, World!");
-   return 0;
-}
+int main(int argc, char *argv[]) { </br>
+/* printf() displays the string inside quotation  */ </br>
+   printf("Hello, World!"); </br>
+   return 0; </br>
+} </br>
 
 PS2 : You can also use CLANG compiler included in MSYS2 package in command console on Windows (CMD.EXE) with next instructions :
 
 set PATHSAV=%PATH%
 set PATH=C:\msys64\mingw64\bin;%PATH%
 
-REM   Compile + link in one pass
-clang hellowworld.c -o hellowworld.exe
-REM   Compile + link in two pass
-clang -c hellowworld.c -o hellowworld.obj --target=x86_64-w64-windows-gnu
-clang hellowworld.obj -o hellowworld.exe -Wl,-subsystem=console --target=x86_64-w64-windows-gnu
+REM   Compile + link in one pass    </br>
+clang hellowworld.c -o hellowworld.exe   </br>
+REM   Compile + link in two pass    </br>
+clang -c hellowworld.c -o hellowworld.obj --target=x86_64-w64-windows-gnu   </br>
+clang hellowworld.obj -o hellowworld.exe -Wl,-subsystem=console --target=x86_64-w64-windows-gnu n</br>
 
 Continue with use of CLANG compiler, and don't forgive, at the end of your work, to return to initial state :
 
