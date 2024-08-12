@@ -1,10 +1,10 @@
 
 # How config CLANG Compiler (32 and 64 bits) (+ MSYS2) into Code::Blocks on Windows 11 64 bits.
 
-Author :					Thierry DECHAIZE
-Creation date : 			2024/08/10
-Modification date : 		nnnn/nn/nn
-Reason of modification : 	blah, blah, blah ...
+* Author :					Thierry DECHAIZE
+* Creation date : 			2024/08/10
+* Modification date : 		nnnn/nn/nn
+* Reason of modification : 	blah, blah, blah ...
 
 				Code::Blocks : the best and great free IDE for Windows, Linux and ... Mac OS
 
