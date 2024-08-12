@@ -120,3 +120,4 @@ and search that it you interest in this text file.
 							
 You can consult many documentation on site : https://clang.llvm.org/docs/UsersManual.html
 
+email :thierry.dechaize@gmail.com
